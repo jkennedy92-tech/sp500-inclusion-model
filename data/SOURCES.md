@@ -1,0 +1,7 @@
+# Event study fallback data
+
+The six rows in [tesla_event_fallback.csv](tesla_event_fallback.csv) are actual daily closing observations retrieved on November 30, 2026. The CSV includes the announcement, inclusion and four scheduled milestones.
+
+- **TSLA** uses Yahoo Finance historical `Close` in USD per share, adjusted for splits. For these dates the reported `Close` and `Adj Close` are identical. [Yahoo historical chart response](https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1605484800&period2=1640217600&interval=1d) · [Tesla’s August 2022 split announcement](https://ir.tesla.com/press-release/tesla-announces-three-one-stock-split)
+- **S&P 500** uses S&P Dow Jones Indices’ closing price index, FRED series `SP500`, in index points. The offline CSV column is named `^GSPC` to match the live Yahoo ticker for the same price index. [FRED source CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2020-11-16&coed=2021-12-21)
+- **Event dates.** S&P Dow Jones Indices announced the inclusion on November 16, 2020 and made it effective before the December 21, 2020 open. The +3 month target, March 21, 2021, was a Sunday, so the study uses Friday, March 19. [Announcement](https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201116-1258362/1258362_tdec215addconsult.pdf) · [Inclusion and AIV spinoff](https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201211-1277389/1277389_tes15aircaivspindnkn4.pdf)

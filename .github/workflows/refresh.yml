@@ -1,0 +1,45 @@
+name: Daily S&P 500 model refresh
+
+'on':
+  schedule:
+    - cron: '17 18 * * *'
+      timezone: America/New_York
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the model
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Verify model and dashboard
+        run: python -m unittest discover -s tests -v
+
+      - name: Refresh model
+        run: python main.py --output-dir refresh
+
+      - name: Store the saved run
+        uses: actions/upload-artifact@v6
+        with:
+          name: sp500-model-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            refresh/summary.csv
+            refresh/tesla_event_study.png
+          if-no-files-found: error
+          retention-days: 30

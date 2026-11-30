@@ -1,0 +1,5 @@
+yfinance==1.8.0
+pandas==2.2.3
+Pillow==12.3.0
+streamlit==1.61.1
+altair==6.2.2

@@ -1,0 +1,75 @@
+section,metric,value,unit,status,source,as_of,retrieved_at,details
+Market data,SpaceX valuation used,1858.976088064,USD bn,LIVE,"Yahoo Finance via yfinance, SPCX marketCap",2026-11-30T14:29:23-05:00,2026-11-30T14:29:24-05:00,Yahoo-reported equity market cap divided by 1 billion. Share counts can lag. Quote price: $136.88. Implied share count: 13.581B.
+Market data,S&P 500 level (display only),7348.7900390625,points,LIVE,"Yahoo Finance via yfinance, ^GSPC daily bar",2026-11-30,2026-11-30T14:29:24-05:00,Display only. The latest daily bar may still be in progress.
+Historical base,Index level,7554.29,points,MANUAL,"Damodaran snapshot, as supplied in Professor's build guide, Step 7",2026-06-15,,Fixed classroom snapshot.
+Historical base,Float-adjusted aggregate cap,63498.44,USD bn,MANUAL,"Damodaran snapshot, as supplied in Professor's build guide, Step 7",2026-06-15,,Fixed classroom snapshot.
+Historical base,Aggregate dividends,664.9,USD bn,MANUAL,"Professor's build guide, Step 7",2025,,
+Historical base,Index units,0.11896811953175541,points per USD bn,CALCULATED,Fixed Damodaran snapshot,2026-06-15,2026-11-30T14:29:24-05:00,
+Historical base,Index dividend,79.10190267666417,points,CALCULATED,Damodaran index units × Step 7 aggregate dividends,2026-06-15 (units); 2025 (dividends),2026-11-30T14:29:24-05:00,
+Scenario inputs,Assumed trailing P/E,24.0,x,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Scenario inputs,Cap per removed company,1.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Scenario inputs,Companies removed,3,companies,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Scenario inputs,SpaceX fallback valuation,1870.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Index mechanics,Float-adjusted cap added,3675.9760880639997,USD bn,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Index mechanics,Cap removed,3.0,USD bn,CALCULATED,"Professor's build guide, Step 7",Undated assignment,2026-11-30T14:29:24-05:00,
+Index mechanics,New aggregate cap,67171.416088064,USD bn,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Index mechanics,New index units,0.11246286649809602,points per USD bn,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Index mechanics,Index level after swap,7554.29,points,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Index mechanics,Combined weight,5.472530284674468,%,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Index mechanics,Base earnings,2645.7683333333334,USD bn,CALCULATED,Historical aggregate cap ÷ Step 7 trailing P/E,2026-06-15,2026-11-30T14:29:24-05:00,
+Index mechanics,New earnings,2622.7683333333334,USD bn,CALCULATED,Base earnings + Step 7 net incomes,2026-06-15,2026-11-30T14:29:24-05:00,
+Index mechanics,New index P/E,25.610884207487125,x,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+SpaceX,Valuation,1858.976088064,USD bn,LIVE,"Yahoo Finance via yfinance, SPCX marketCap",2026-11-30T14:29:23-05:00,2026-11-30T14:29:24-05:00,Yahoo-reported equity market cap divided by 1 billion. Share counts can lag. Quote price: $136.88. Implied share count: 13.581B.
+SpaceX,Free float,100.0,%,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+SpaceX,Net income,0.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+SpaceX,Float-adjusted cap added,1858.976088064,USD bn,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+SpaceX,Index weight,2.767510641173352,%,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+OpenAI,Valuation,852.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+OpenAI,Free float,100.0,%,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+OpenAI,Net income,-15.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+OpenAI,Float-adjusted cap added,852.0,USD bn,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+OpenAI,Index weight,1.268396662775427,%,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Anthropic,Valuation,965.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Anthropic,Free float,100.0,%,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Anthropic,Net income,-8.0,USD bn,MANUAL,"Professor's build guide, Step 7",Undated assignment,,Prescribed classroom assumption.
+Anthropic,Float-adjusted cap added,965.0,USD bn,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Anthropic,Index weight,1.436622980725689,%,CALCULATED,Fixed Damodaran snapshot + Step 7 assumptions + LIVE SPCX,2026-06-15 (base); 2026-11-30T14:29:23-05:00 (SpaceX),2026-11-30T14:29:24-05:00,
+Tie-out,Base index units,0.11896811953175541,,TIE,"Professor's build guide, Step 7",2026-06-15,2026-11-30T14:29:24-05:00,Target 0.119; absolute tolerance 0.001
+Tie-out,Index dividend,79.10190267666417,,TIE,"Professor's build guide, Step 7",2026-06-15,2026-11-30T14:29:24-05:00,Target 79.12; absolute tolerance 0.1
+Tie-out,Index level after swap,7554.29,,TIE,"Professor's build guide, Step 7",2026-06-15,2026-11-30T14:29:24-05:00,Target 7554.29; absolute tolerance 1e-08
+Tesla event study | Announcement,Target date,2020-11-16,,REFERENCE,S&P DJI inclusion calendar and anniversary convention,2020-11-16,,
+Tesla event study | Announcement,TSLA close,136.02999877929688,USD/share,LIVE,"Yahoo Finance via yfinance, TSLA historical Close",2020-11-16,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | Announcement,^GSPC close,3626.909912109375,points,LIVE,"Yahoo Finance via yfinance, ^GSPC historical Close",2020-11-16,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | Announcement,Tesla cumulative return,0.0,%,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close)",2020-11-16,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | Announcement,S&P 500 cumulative return,0.0,%,CALCULATED,"^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2020-11-16,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | Announcement,Abnormal return,0.0,pp,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close) minus ^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2020-11-16,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | Inclusion,Target date,2020-12-21,,REFERENCE,S&P DJI inclusion calendar and anniversary convention,2020-12-21,,
+Tesla event study | Inclusion,TSLA close,216.6199951171875,USD/share,LIVE,"Yahoo Finance via yfinance, TSLA historical Close",2020-12-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | Inclusion,^GSPC close,3694.919921875,points,LIVE,"Yahoo Finance via yfinance, ^GSPC historical Close",2020-12-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | Inclusion,Tesla cumulative return,59.24428218855211,%,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close)",2020-12-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | Inclusion,S&P 500 cumulative return,1.8751502357021943,%,CALCULATED,"^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2020-12-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | Inclusion,Abnormal return,57.36913195284992,pp,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close) minus ^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2020-12-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +1 month,Target date,2021-01-21,,REFERENCE,S&P DJI inclusion calendar and anniversary convention,2021-01-21,,
+Tesla event study | +1 month,TSLA close,281.663330078125,USD/share,LIVE,"Yahoo Finance via yfinance, TSLA historical Close",2021-01-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +1 month,^GSPC close,3853.070068359375,points,LIVE,"Yahoo Finance via yfinance, ^GSPC historical Close",2021-01-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +1 month,Tesla cumulative return,107.05971668434127,%,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close)",2021-01-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +1 month,S&P 500 cumulative return,6.235615488956747,%,CALCULATED,"^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-01-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +1 month,Abnormal return,100.82410119538451,pp,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close) minus ^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-01-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +3 months,Target date,2021-03-21,,REFERENCE,S&P DJI inclusion calendar and anniversary convention,2021-03-19,,
+Tesla event study | +3 months,TSLA close,218.2899932861328,USD/share,LIVE,"Yahoo Finance via yfinance, TSLA historical Close",2021-03-19,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +3 months,^GSPC close,3913.10009765625,points,LIVE,"Yahoo Finance via yfinance, ^GSPC historical Close",2021-03-19,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +3 months,Tesla cumulative return,60.471951220332976,%,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close)",2021-03-19,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +3 months,S&P 500 cumulative return,7.890744255636317,%,CALCULATED,"^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-03-19,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +3 months,Abnormal return,52.58120696469666,pp,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close) minus ^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-03-19,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +6 months,Target date,2021-06-21,,REFERENCE,S&P DJI inclusion calendar and anniversary convention,2021-06-21,,
+Tesla event study | +6 months,TSLA close,206.94332885742188,USD/share,LIVE,"Yahoo Finance via yfinance, TSLA historical Close",2021-06-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +6 months,^GSPC close,4224.7900390625,points,LIVE,"Yahoo Finance via yfinance, ^GSPC historical Close",2021-06-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +6 months,Tesla cumulative return,52.130655527814106,%,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close)",2021-06-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +6 months,S&P 500 cumulative return,16.48455962352271,%,CALCULATED,"^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-06-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +6 months,Abnormal return,35.6460959042914,pp,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close) minus ^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-06-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +12 months,Target date,2021-12-21,,REFERENCE,S&P DJI inclusion calendar and anniversary convention,2021-12-21,,
+Tesla event study | +12 months,TSLA close,312.84332275390625,USD/share,LIVE,"Yahoo Finance via yfinance, TSLA historical Close",2021-12-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +12 months,^GSPC close,4649.22998046875,points,LIVE,"Yahoo Finance via yfinance, ^GSPC historical Close",2021-12-21,2026-11-30T14:29:24-05:00,Historical daily closes redownloaded for this run.
+Tesla event study | +12 months,Tesla cumulative return,129.98112589964936,%,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close)",2021-12-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +12 months,S&P 500 cumulative return,28.187081927403156,%,CALCULATED,"^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-12-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
+Tesla event study | +12 months,Abnormal return,101.7940439722462,pp,CALCULATED,"TSLA (LIVE, Yahoo Finance via yfinance, TSLA historical Close) minus ^GSPC (LIVE, Yahoo Finance via yfinance, ^GSPC historical Close)",2021-12-21,2026-11-30T14:29:24-05:00,Cumulative price returns relative to the 2020-11-16 close.
